@@ -1,6 +1,11 @@
-### Draw red dot on green polka dots (Development)
-1. Input video is “Video 1.mp4”
-2. In this task, detect the green polka dots in the video. (HSV filtering)
-3. Hardcoding the HSV range values for green color.
-4. Drawing a red dot at the center of each green polka dot.
-5. Doing for all the frames in the video and generate an output video.
+# Marking Green Polka Dots in a Video (OpenCV)
+
+Detects the green polka dots in `Video 1.mp4` with HSV colour thresholding, finds each dot's centre from its contour moments, draws a red dot there, and writes the result to `Output1.mp4` at the input's frame rate.
+
+## Run
+```bash
+pip install opencv-python numpy
+python Code1.py
+```
+
+**Stack:** Python · OpenCV · NumPy
